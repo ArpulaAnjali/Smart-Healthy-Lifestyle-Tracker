@@ -1,16 +1,35 @@
-# React + Vite
+# 🏥 SmartHealth Lifestyle Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+SmartHealth Lifestyle Tracker is a modern and responsive health management web application built using React.js. The application helps users monitor their daily lifestyle habits through interactive dashboards and health tracking tools.
 
-Currently, two official plugins are available:
+Users can track water intake, meals, exercise routines, sleep patterns, and Body Mass Index (BMI) while receiving health insights and recommendations. The project focuses on creating an engaging user experience with a clean UI, intuitive navigation, and data visualization features.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project demonstrates frontend development skills including component-based architecture, state management, responsive design, routing, and interactive user interfaces using React.js.
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📊 Interactive Dashboard
+- 💧 Water Intake Tracking
+- 🍽️ Meal Monitoring
+- 🏃 Exercise Tracking
+- 😴 Sleep Monitoring
+- ⚖️ BMI Calculator
+- 📈 Health Analytics
+- 🌙 Dark Mode Interface
+- 📱 Responsive Design
 
-## Expanding the Oxlint configuration
+## 🎯 Learning Outcomes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Through this project, I gained hands-on experience in:
+
+- Building Single Page Applications (SPA) using React.js
+- Creating reusable components
+- Managing application state
+- Implementing React Router for navigation
+- Designing responsive user interfaces
+- Developing health-related calculators and analytics dashboards
+- Improving frontend project structure and code organization
+
+## 🚀 Why SmartHealth?
+
+Maintaining a healthy lifestyle requires consistency and awareness. SmartHealth provides a centralized platform where users can visualize and track their daily habits, making it easier to stay motivated and achieve fitness goals.
