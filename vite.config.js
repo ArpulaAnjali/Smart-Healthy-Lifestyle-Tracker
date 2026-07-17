@@ -4,6 +4,6 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/Smart-Healthy-Lifestyle-Tracker/',
+  base: process.env.VERCEL ? '/' : '/Smart-Healthy-Lifestyle-Tracker/',
 })
 
